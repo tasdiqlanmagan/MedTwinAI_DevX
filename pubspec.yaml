@@ -1,0 +1,50 @@
+name: medtwin_ai
+description: MedTwin AI - Medical Assistant App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Storage
+  shared_preferences: ^2.2.2
+
+  # State management
+  provider: ^6.1.1
+
+  # URL launching (video consult links)
+  url_launcher: ^6.2.4
+
+  # Date formatting
+  intl: ^0.20.0
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+  # Google Fonts
+  google_fonts: ^8.1.0
+
+  # UUID for unique IDs
+  uuid: ^4.3.3
+
+  # Geolocation for nearby hospitals
+  geolocator: ^13.0.1
+
+  # Local notifications for medication reminders
+  flutter_local_notifications: ^17.2.1
+  timezone: ^0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+
